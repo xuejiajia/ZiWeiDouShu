@@ -1,0 +1,5 @@
+# 三个子项目各自是独立 git 仓库（各有远端与历史），本仓库只做索引，
+# 不承载它们的内容——尤其不要把 node_modules 之类带进来。
+
+ziwei-doushu/
+ziwei-doushu-skill/
